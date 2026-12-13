@@ -1,14 +1,23 @@
-# Hey, I'm @itzaiguy 👋
+[![itzaiguy. A green ASCII horse with legs that keep growing. Click to open Endless Horse.](endless-horse.svg)](https://github.com/itzaiguy/Endless-Horse)
 
-![A retro terminal with a pixel cat chasing a bug. The terminal says “git push --hope”.](bug-hunt.svg)
+## About
 
-I gave my bugs a head start. The cat took it personally.
+I build Android apps and interactive web experiments.
 
-<details>
-<summary>Open the incident report</summary>
+[Portfolio](https://dissanayakadmsn.netlify.app/) · [YouTube](https://www.youtube.com/@AIGuyLK) · [TikTok](https://www.tiktok.com/@itz.ai.guy.lk) · [LinkedIn](https://www.linkedin.com/in/sithum-nimsara-3591193a8)
 
-- **Suspect:** One (1) extremely fast bug.
-- **Assigned to:** A cat with write access.
-- **Status:** The cat has closed the laptop.
+## Projects
 
-</details>
+| Project | What it does |
+| --- | --- |
+| [SecureVault](https://github.com/itzaiguy/SecureVault) | Offline encrypted file vault for Android |
+| [Robot Arm](https://github.com/itzaiguy/robot-arm) | A robotic arm that follows your mouse |
+| [Endless Horse](https://github.com/itzaiguy/Endless-Horse) | An ASCII horse that gets taller the farther you scroll |
+
+## Tech stack
+
+![Kotlin, Jetpack Compose, HTML and CSS, JavaScript, and Three.js](tech-stack.svg)
+
+## GitHub activity
+
+[Contribution graph](https://github.com/itzaiguy#js-contribution-activity-description) · [All repositories](https://github.com/itzaiguy?tab=repositories)
