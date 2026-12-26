@@ -1,14 +1,9 @@
-<img src="profile-banner.svg" alt="itzaiguy — Dissanayaka DMSN. Android apps and interactive web." width="100%">
+# Dissanayaka DMSN
 
-<br>
+I build Android apps and interactive web experiences.
 
-### A little about me
+I work mostly with **Kotlin**, **Jetpack Compose**, **JavaScript**, and **Three.js**.
 
-I'm Dissanayaka DMSN. I make Android apps and interactive things for the web.
+If you want to see what I’m making or talk about an idea, find me here:
 
-**Android** &nbsp; Kotlin · Jetpack Compose  
-**Web** &nbsp; HTML · CSS · JavaScript · Three.js
-
-<br>
-
-[YouTube ↗](https://www.youtube.com/@AIGuyLK) &nbsp; / &nbsp; [TikTok ↗](https://www.tiktok.com/@itz.ai.guy.lk) &nbsp; / &nbsp; [LinkedIn ↗](https://www.linkedin.com/in/sithum-nimsara-3591193a8)
+[YouTube](https://www.youtube.com/@AIGuyLK) · [TikTok](https://www.tiktok.com/@itz.ai.guy.lk) · [LinkedIn](https://www.linkedin.com/in/sithum-nimsara-3591193a8)
